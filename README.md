@@ -6,7 +6,7 @@
 ## 🚀 Overview
 The **Urban Intelligence System** is a data-driven project designed to analyze and predict urban conditions using multiple data sources such as weather, traffic, and air pollution data.
 
-This system combines **data analysis, machine learning, and an AI-powered chatbot** to provide meaningful insights and enable users to interact with data in a natural language format.
+This system combines **data analysis, machine learning, and an AI-powered chatbot** to provide meaningful insights and enable users to interact with data in a natural language format and gives us smart suggestions.
 
 ---
 
